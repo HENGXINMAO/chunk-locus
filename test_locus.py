@@ -2,6 +2,7 @@
 
 import itertools
 import json
+import os
 import random
 import subprocess
 import sys
@@ -233,6 +234,24 @@ class PlacementTests(unittest.TestCase):
                 r["ok"], len(paths) == 1 and "never" not in cov.values(), d
             )
         self.assertEqual(cases, {"unique", "impossible", "ambiguous"})
+
+    def test_closed_output_pipe(self):
+        for args in ([], ["--html"]):
+            with self.subTest(args=args):
+                reader, writer = os.pipe()
+                os.close(reader)  # No timing dependency on a downstream process.
+                with os.fdopen(writer, "wb") as sink:
+                    result = subprocess.run(
+                        [sys.executable, "-B", str(HERE / "chunk_locus.py"), "-", *args],
+                        input=b'{"source":"hi","chunks":["hi"]}',
+                        stdout=sink,
+                        stderr=subprocess.PIPE,
+                        timeout=10,
+                    )
+                self.assertEqual(result.returncode, 2, result.stderr)
+                self.assertIn(b"cannot read input or write output", result.stderr)
+                self.assertNotIn(b"Exception ignored", result.stderr)
+                self.assertNotIn(b"Traceback", result.stderr)
 
     def test_cli(self):
         def run(payload, *args):
