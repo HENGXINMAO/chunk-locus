@@ -322,7 +322,13 @@ def main(argv=None):
             payload = render(report)
         else:
             payload = json.dumps(report, separators=(",", ":"))
-        sys.stdout.buffer.write(payload.encode("utf-8") + b"\n")
+        try:
+            sys.stdout.buffer.write(payload.encode("utf-8") + b"\n")
+            sys.stdout.buffer.flush()
+        except OSError:
+            # A second flush at interpreter shutdown would override exit code 2.
+            sys.stdout.close()
+            raise
         return 0 if report["ok"] else 1
     except InputError as exc:
         print(f"chunk-locus: {exc}", file=sys.stderr)
