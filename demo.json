@@ -1,0 +1,4 @@
+{
+  "source": "S|ab|ab|ab|X|END",
+  "chunks": ["S|", "|ab|", "|ab|", "|END"]
+}

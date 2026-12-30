@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="308" viewBox="0 0 920 308">
+<title>Three alignments, with source offset eleven always missed</title>
+<rect width="920" height="308" rx="16" fill="#f4f3ed"/>
+<g font-family="monospace" font-size="16" fill="#203137">
+<text x="32" y="42" font-size="18" font-weight="bold">CHUNK LOCUS</text>
+<text x="878" y="42" text-anchor="end" font-size="13" fill="#596769">4 CHUNKS / 16 POSITIONS</text>
+<path d="M32 60H888" stroke="#d6d7d1"/>
+<text x="32" y="93" font-size="15">Source</text>
+<text text-anchor="middle" x="198" y="93" font-weight="bold">S</text>
+<text text-anchor="middle" x="242" y="93" font-weight="bold">|</text>
+<text text-anchor="middle" x="286" y="93" font-weight="bold">a</text>
+<text text-anchor="middle" x="330" y="93" font-weight="bold">b</text>
+<text text-anchor="middle" x="374" y="93" font-weight="bold">|</text>
+<text text-anchor="middle" x="418" y="93" font-weight="bold">a</text>
+<text text-anchor="middle" x="462" y="93" font-weight="bold">b</text>
+<text text-anchor="middle" x="506" y="93" font-weight="bold">|</text>
+<text text-anchor="middle" x="550" y="93" font-weight="bold">a</text>
+<text text-anchor="middle" x="594" y="93" font-weight="bold">b</text>
+<text text-anchor="middle" x="638" y="93" font-weight="bold">|</text>
+<text text-anchor="middle" x="682" y="93" font-weight="bold">X</text>
+<text text-anchor="middle" x="726" y="93" font-weight="bold">|</text>
+<text text-anchor="middle" x="770" y="93" font-weight="bold">E</text>
+<text text-anchor="middle" x="814" y="93" font-weight="bold">N</text>
+<text text-anchor="middle" x="858" y="93" font-weight="bold">D</text>
+<text x="32" y="132" font-size="15">Earliest</text>
+<rect fill="#197771" x="179" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="223" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="267" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="311" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="355" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="399" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="443" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="487" y="113" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="531" y="113" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="575" y="113" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="619" y="113" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="663" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="707" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="751" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="795" y="113" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="839" y="113" width="38" height="23" rx="4"/>
+<text x="32" y="171" font-size="15">Another path</text>
+<rect fill="#197771" x="179" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="223" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="267" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="311" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="355" y="152" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="399" y="152" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="443" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="487" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="531" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="575" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="619" y="152" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="663" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="707" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="751" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="795" y="152" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="839" y="152" width="38" height="23" rx="4"/>
+<text x="32" y="210" font-size="15">Latest</text>
+<rect fill="#197771" x="179" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="223" y="191" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="267" y="191" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="311" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="355" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="399" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="443" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="487" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="531" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="575" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="619" y="191" width="38" height="23" rx="4"/>
+<rect fill="#dfe4df" x="663" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="707" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="751" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="795" y="191" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="839" y="191" width="38" height="23" rx="4"/>
+<text x="32" y="249" font-size="15">All paths</text>
+<rect fill="#197771" x="179" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="223" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="267" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="311" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="355" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="399" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="443" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="487" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="531" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="575" y="230" width="38" height="23" rx="4"/>
+<rect fill="#dd9e2e" x="619" y="230" width="38" height="23" rx="4"/>
+<rect fill="#c85c45" x="663" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="707" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="751" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="795" y="230" width="38" height="23" rx="4"/>
+<rect fill="#197771" x="839" y="230" width="38" height="23" rx="4"/>
+<circle cx="185" cy="281" r="6" fill="#197771"/>
+<text x="200" y="286" font-size="14">Always covered</text>
+<circle cx="431" cy="281" r="6" fill="#dd9e2e"/>
+<text x="446" y="286" font-size="14">Sometimes covered</text>
+<circle cx="677" cy="281" r="6" fill="#c85c45"/>
+<text x="692" y="286" font-size="14">Never covered</text>
+</g>
+</svg>
